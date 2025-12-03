@@ -1,0 +1,68 @@
+25-06-09 14:12:27.787 : ##################################################
+25-06-09 14:12:27.788 : mode: train
+25-06-09 14:12:27.788 : model: YeNet
+25-06-09 14:12:27.789 : train data dir: /content/Deep-Steganalysis-m/Deep-Steganalysis-m/train_data_dir
+25-06-09 14:12:27.790 : val data dir: /content/Deep-Steganalysis-m/Deep-Steganalysis-m/val_data_dir
+25-06-09 14:12:27.790 : test data dir: /content/Deep-Steganalysis-m/Deep-Steganalysis-m/test_data_dir
+25-06-09 14:13:37.132 : ##################################################
+25-06-09 14:13:37.133 : mode: train
+25-06-09 14:13:37.134 : model: YeNet
+25-06-09 14:13:37.135 : train data dir: Deep-Steganalysis-m/train_data_dir
+25-06-09 14:13:37.135 : val data dir: Deep-Steganalysis-m/val_data_dir
+25-06-09 14:13:37.135 : test data dir: Deep-Steganalysis-m/test_data_dir
+25-06-09 14:17:14.623 : ##################################################
+25-06-09 14:17:14.624 : mode: train
+25-06-09 14:17:14.625 : model: YeNet
+25-06-09 14:17:14.625 : train data dir: train_data_dir
+25-06-09 14:17:14.626 : val data dir: val_data_dir
+25-06-09 14:17:14.626 : test data dir: test_data_dir
+25-06-09 14:17:46.465 : Epoch: 2/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6932, AVG_ACC: 49.8007 | Validating, AVG_Loss 0.6932, AVG_ACC: 50.0000
+25-06-09 14:18:16.478 : Epoch: 4/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6932, AVG_ACC: 49.8007 | Validating, AVG_Loss 0.6930, AVG_ACC: 52.4590
+25-06-09 14:18:46.772 : Epoch: 6/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6930, AVG_ACC: 50.9681 | Validating, AVG_Loss 0.6875, AVG_ACC: 54.9180
+25-06-09 14:19:17.174 : Epoch: 8/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.5354, AVG_ACC: 71.4408 | Validating, AVG_Loss 0.3146, AVG_ACC: 87.9098
+25-06-09 14:19:47.505 : Epoch: 10/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.2979, AVG_ACC: 86.1333 | Validating, AVG_Loss 0.2441, AVG_ACC: 91.1885
+25-06-09 14:20:17.779 : Epoch: 12/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.2672, AVG_ACC: 88.4396 | Validating, AVG_Loss 0.2278, AVG_ACC: 93.0328
+25-06-09 14:20:47.998 : Epoch: 14/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.2511, AVG_ACC: 89.0945 | Validating, AVG_Loss 0.2317, AVG_ACC: 90.5738
+25-06-09 14:21:18.321 : Epoch: 16/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.2049, AVG_ACC: 91.3440 | Validating, AVG_Loss 0.1342, AVG_ACC: 94.2623
+25-06-09 14:21:48.458 : Epoch: 18/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1798, AVG_ACC: 92.2551 | Validating, AVG_Loss 0.1299, AVG_ACC: 96.3115
+25-06-09 14:22:18.723 : Epoch: 20/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1495, AVG_ACC: 93.6503 | Validating, AVG_Loss 0.1080, AVG_ACC: 96.5164
+25-06-09 14:22:48.959 : Epoch: 22/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1357, AVG_ACC: 94.3337 | Validating, AVG_Loss 0.1614, AVG_ACC: 93.8525
+25-06-09 14:23:19.338 : Epoch: 24/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1121, AVG_ACC: 95.0740 | Validating, AVG_Loss 0.1014, AVG_ACC: 96.5164
+25-06-09 14:23:49.831 : Epoch: 26/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1233, AVG_ACC: 94.8462 | Validating, AVG_Loss 0.0749, AVG_ACC: 97.5410
+25-06-09 14:24:20.142 : Epoch: 28/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.0954, AVG_ACC: 95.9567 | Validating, AVG_Loss 0.1198, AVG_ACC: 95.6967
+25-06-09 14:24:50.444 : Epoch: 30/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.1064, AVG_ACC: 95.5866 | Validating, AVG_Loss 0.2106, AVG_ACC: 93.6475
+25-06-09 14:25:20.897 : Epoch: 32/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0799, AVG_ACC: 97.0387 | Validating, AVG_Loss 0.0834, AVG_ACC: 96.7213
+25-06-09 14:25:51.402 : Epoch: 34/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0919, AVG_ACC: 96.5262 | Validating, AVG_Loss 0.0684, AVG_ACC: 97.3361
+25-06-09 14:26:21.832 : Epoch: 36/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0759, AVG_ACC: 96.7825 | Validating, AVG_Loss 0.0548, AVG_ACC: 97.5410
+25-06-09 14:26:52.223 : Epoch: 38/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0675, AVG_ACC: 97.4374 | Validating, AVG_Loss 0.0747, AVG_ACC: 97.7459
+25-06-09 14:27:22.688 : Epoch: 40/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0619, AVG_ACC: 97.4089 | Validating, AVG_Loss 0.0776, AVG_ACC: 96.9262
+25-06-09 14:27:53.176 : Epoch: 42/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0628, AVG_ACC: 97.2665 | Validating, AVG_Loss 0.0544, AVG_ACC: 97.7459
+25-06-09 14:28:23.454 : Epoch: 44/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0846, AVG_ACC: 96.6970 | Validating, AVG_Loss 0.0705, AVG_ACC: 96.9262
+25-06-09 14:28:53.718 : Epoch: 46/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0615, AVG_ACC: 97.3235 | Validating, AVG_Loss 0.0994, AVG_ACC: 96.7213
+25-06-09 14:29:23.992 : Epoch: 48/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0589, AVG_ACC: 97.4943 | Validating, AVG_Loss 0.0474, AVG_ACC: 98.3607
+25-06-09 14:29:54.297 : Epoch: 50/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0777, AVG_ACC: 96.9533 | Validating, AVG_Loss 0.0524, AVG_ACC: 97.5410
+25-06-09 14:30:24.659 : Epoch: 52/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0522, AVG_ACC: 97.8075 | Validating, AVG_Loss 0.0435, AVG_ACC: 98.3607
+25-06-09 14:30:54.909 : Epoch: 54/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0599, AVG_ACC: 97.7221 | Validating, AVG_Loss 0.0609, AVG_ACC: 97.7459
+25-06-09 14:31:25.202 : Epoch: 56/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0578, AVG_ACC: 97.2950 | Validating, AVG_Loss 0.0505, AVG_ACC: 97.9508
+25-06-09 14:31:55.619 : Epoch: 58/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0645, AVG_ACC: 97.7221 | Validating, AVG_Loss 0.0494, AVG_ACC: 98.1557
+25-06-09 14:32:25.965 : Epoch: 60/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0414, AVG_ACC: 98.0923 | Validating, AVG_Loss 0.0511, AVG_ACC: 98.3607
+25-06-09 14:32:56.461 : Epoch: 62/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0369, AVG_ACC: 98.3770 | Validating, AVG_Loss 0.0487, AVG_ACC: 98.3607
+25-06-09 14:33:26.775 : Epoch: 64/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0427, AVG_ACC: 97.9499 | Validating, AVG_Loss 0.0479, AVG_ACC: 98.1557
+25-06-09 14:33:57.233 : Epoch: 66/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0348, AVG_ACC: 98.5478 | Validating, AVG_Loss 0.0497, AVG_ACC: 98.3607
+25-06-09 14:34:27.801 : Epoch: 68/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0349, AVG_ACC: 98.4909 | Validating, AVG_Loss 0.0503, AVG_ACC: 97.9508
+25-06-09 14:34:58.162 : Epoch: 70/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0425, AVG_ACC: 98.1207 | Validating, AVG_Loss 0.0488, AVG_ACC: 98.1557
+25-06-09 14:35:28.623 : Epoch: 72/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0320, AVG_ACC: 98.4339 | Validating, AVG_Loss 0.2554, AVG_ACC: 95.9016
+25-06-09 14:35:59.309 : Epoch: 74/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0354, AVG_ACC: 98.4909 | Validating, AVG_Loss 0.0672, AVG_ACC: 97.7459
+25-06-09 14:36:29.851 : Epoch: 76/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0327, AVG_ACC: 98.6617 | Validating, AVG_Loss 0.0415, AVG_ACC: 97.7459
+25-06-09 14:37:00.436 : Epoch: 78/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0269, AVG_ACC: 99.0034 | Validating, AVG_Loss 0.0454, AVG_ACC: 97.9508
+25-06-09 14:37:31.045 : Epoch: 80/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0274, AVG_ACC: 98.8326 | Validating, AVG_Loss 0.0472, AVG_ACC: 97.7459
+25-06-09 14:38:01.739 : Epoch: 82/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0282, AVG_ACC: 98.9180 | Validating, AVG_Loss 0.0490, AVG_ACC: 97.9508
+25-06-09 14:38:32.427 : Epoch: 84/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0252, AVG_ACC: 98.9180 | Validating, AVG_Loss 0.0589, AVG_ACC: 97.7459
+25-06-09 14:39:03.089 : Epoch: 86/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0318, AVG_ACC: 98.3770 | Validating, AVG_Loss 0.0505, AVG_ACC: 98.3607
+25-06-09 14:39:33.626 : Epoch: 88/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0385, AVG_ACC: 98.5478 | Validating, AVG_Loss 0.0324, AVG_ACC: 98.3607
+25-06-09 14:40:04.061 : Epoch: 90/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0324, AVG_ACC: 98.4624 | Validating, AVG_Loss 0.0450, AVG_ACC: 97.7459
+25-06-09 14:40:34.547 : Epoch: 92/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0204, AVG_ACC: 99.2312 | Validating, AVG_Loss 0.0559, AVG_ACC: 97.9508
+25-06-09 14:41:04.912 : Epoch: 94/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0207, AVG_ACC: 99.2027 | Validating, AVG_Loss 0.0463, AVG_ACC: 97.9508
+25-06-09 14:41:35.384 : Epoch: 96/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0235, AVG_ACC: 98.8895 | Validating, AVG_Loss 0.0502, AVG_ACC: 97.7459
+25-06-09 14:42:05.634 : Epoch: 98/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0186, AVG_ACC: 99.2027 | Validating, AVG_Loss 0.0410, AVG_ACC: 97.9508
+25-06-09 14:42:35.987 : Epoch: 100/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0197, AVG_ACC: 99.1458 | Validating, AVG_Loss 0.0561, AVG_ACC: 97.7459

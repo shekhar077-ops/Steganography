@@ -1,0 +1,6 @@
+25-05-29 18:43:31.139 : ##################################################
+25-05-29 18:43:31.140 : mode: train
+25-05-29 18:43:31.140 : model: SRNet
+25-05-29 18:43:31.140 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 18:43:31.141 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 18:43:31.141 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir

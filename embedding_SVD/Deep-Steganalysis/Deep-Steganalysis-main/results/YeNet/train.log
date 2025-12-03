@@ -1,0 +1,109 @@
+25-05-29 18:45:35.380 : ##################################################
+25-05-29 18:45:35.381 : mode: train
+25-05-29 18:45:35.382 : model: YeNet
+25-05-29 18:45:35.382 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 18:45:35.382 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 18:45:35.382 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir
+25-05-29 21:03:47.307 : ##################################################
+25-05-29 21:03:47.308 : mode: train
+25-05-29 21:03:47.308 : model: YeNet
+25-05-29 21:03:47.308 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 21:03:47.314 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 21:03:47.314 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir
+25-05-29 21:09:14.083 : ##################################################
+25-05-29 21:09:14.083 : mode: train
+25-05-29 21:09:14.083 : model: YeNet
+25-05-29 21:09:14.084 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 21:09:14.084 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 21:09:14.084 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir
+25-05-29 21:10:38.583 : ##################################################
+25-05-29 21:10:38.583 : mode: train
+25-05-29 21:10:38.584 : model: YeNet
+25-05-29 21:10:38.584 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 21:10:38.584 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 21:10:38.584 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir
+25-05-29 22:16:01.317 : ##################################################
+25-05-29 22:16:01.317 : mode: train
+25-05-29 22:16:01.318 : model: YeNet
+25-05-29 22:16:01.318 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 22:16:01.318 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 22:16:01.318 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir
+25-05-29 22:34:49.095 : ##################################################
+25-05-29 22:34:49.095 : mode: train
+25-05-29 22:34:49.095 : model: YeNet
+25-05-29 22:34:49.096 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/train_data_dir
+25-05-29 22:34:49.096 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/val_data_dir
+25-05-29 22:34:49.096 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/deeplearning_data/test_data_dir
+25-05-29 22:37:30.163 : ##################################################
+25-05-29 22:37:30.164 : mode: train
+25-05-29 22:37:30.164 : model: YeNet
+25-05-29 22:37:30.164 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-29 22:37:30.164 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-29 22:37:30.164 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-29 22:44:07.709 : ##################################################
+25-05-29 22:44:07.709 : mode: train
+25-05-29 22:44:07.709 : model: YeNet
+25-05-29 22:44:07.710 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-29 22:44:07.710 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-29 22:44:07.710 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-29 22:46:11.839 : ##################################################
+25-05-29 22:46:11.839 : mode: train
+25-05-29 22:46:11.839 : model: YeNet
+25-05-29 22:46:11.840 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-29 22:46:11.840 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-29 22:46:11.840 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-29 22:56:29.636 : ##################################################
+25-05-29 22:56:29.636 : mode: train
+25-05-29 22:56:29.636 : model: YeNet
+25-05-29 22:56:29.637 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-29 22:56:29.637 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-29 22:56:29.637 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-29 23:27:14.325 : Epoch: 2/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6932, AVG_ACC: 49.4305 | Validating, AVG_Loss 0.6931, AVG_ACC: 50.0000
+25-05-29 23:54:26.121 : Epoch: 4/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6931, AVG_ACC: 49.8292 | Validating, AVG_Loss 0.6931, AVG_ACC: 50.0000
+25-05-30 00:11:16.387 : Epoch: 6/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6933, AVG_ACC: 51.3383 | Validating, AVG_Loss 0.6931, AVG_ACC: 50.0000
+25-05-30 00:28:09.288 : Epoch: 8/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.6793, AVG_ACC: 53.5308 | Validating, AVG_Loss 0.6914, AVG_ACC: 52.2541
+25-05-30 00:45:03.767 : Epoch: 10/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.4443, AVG_ACC: 78.3599 | Validating, AVG_Loss 0.4098, AVG_ACC: 78.4836
+25-05-30 01:02:06.366 : Epoch: 12/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.2980, AVG_ACC: 86.9305 | Validating, AVG_Loss 0.2699, AVG_ACC: 87.9098
+25-05-30 01:19:19.159 : Epoch: 14/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.2292, AVG_ACC: 91.0023 | Validating, AVG_Loss 0.1916, AVG_ACC: 93.4426
+25-05-30 01:36:09.666 : Epoch: 16/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1772, AVG_ACC: 92.7107 | Validating, AVG_Loss 0.2217, AVG_ACC: 94.4672
+25-05-30 01:53:18.678 : Epoch: 18/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1437, AVG_ACC: 94.3337 | Validating, AVG_Loss 0.1658, AVG_ACC: 96.1066
+25-05-30 02:10:52.512 : Epoch: 20/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1300, AVG_ACC: 94.6754 | Validating, AVG_Loss 0.1405, AVG_ACC: 95.4918
+25-05-30 02:29:51.578 : Epoch: 22/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1202, AVG_ACC: 94.6185 | Validating, AVG_Loss 0.1392, AVG_ACC: 96.9262
+25-05-30 02:48:59.652 : Epoch: 24/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.1022, AVG_ACC: 95.5011 | Validating, AVG_Loss 0.2240, AVG_ACC: 93.2377
+25-05-30 03:08:20.566 : Epoch: 26/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.0912, AVG_ACC: 95.9852 | Validating, AVG_Loss 0.1473, AVG_ACC: 96.7213
+25-05-30 03:54:43.265 : Epoch: 28/100, Learning Rate: 0.00020 | Training, AVG_Loss 0.0803, AVG_ACC: 96.5262 | Validating, AVG_Loss 0.1382, AVG_ACC: 96.7213
+25-05-30 04:34:26.184 : Epoch: 30/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.1036, AVG_ACC: 95.3872 | Validating, AVG_Loss 0.1585, AVG_ACC: 95.6967
+25-05-30 05:16:08.507 : Epoch: 32/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0621, AVG_ACC: 97.3804 | Validating, AVG_Loss 0.1469, AVG_ACC: 96.7213
+25-05-30 05:55:58.581 : Epoch: 34/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0592, AVG_ACC: 97.2665 | Validating, AVG_Loss 0.1547, AVG_ACC: 96.1066
+25-05-30 06:23:59.857 : Epoch: 36/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0590, AVG_ACC: 97.2380 | Validating, AVG_Loss 0.1428, AVG_ACC: 97.1311
+25-05-30 06:50:21.828 : Epoch: 38/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0519, AVG_ACC: 97.6936 | Validating, AVG_Loss 0.1626, AVG_ACC: 97.3361
+25-05-30 07:08:51.355 : Epoch: 40/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0519, AVG_ACC: 97.6367 | Validating, AVG_Loss 0.1750, AVG_ACC: 96.1066
+25-05-30 07:27:50.327 : Epoch: 42/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0537, AVG_ACC: 97.7506 | Validating, AVG_Loss 0.1653, AVG_ACC: 96.3115
+25-05-30 07:47:29.616 : Epoch: 44/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0446, AVG_ACC: 98.2916 | Validating, AVG_Loss 0.1894, AVG_ACC: 96.3115
+25-05-30 08:08:20.463 : Epoch: 46/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0446, AVG_ACC: 98.1207 | Validating, AVG_Loss 0.1727, AVG_ACC: 97.5410
+25-05-30 08:28:17.899 : Epoch: 48/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0422, AVG_ACC: 98.0068 | Validating, AVG_Loss 0.1670, AVG_ACC: 96.9262
+25-05-30 08:49:28.356 : Epoch: 50/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0486, AVG_ACC: 97.8645 | Validating, AVG_Loss 0.1969, AVG_ACC: 96.5164
+25-05-30 09:11:03.226 : Epoch: 52/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0458, AVG_ACC: 98.0638 | Validating, AVG_Loss 0.2039, AVG_ACC: 97.1311
+25-05-30 09:32:36.464 : Epoch: 54/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0469, AVG_ACC: 98.0068 | Validating, AVG_Loss 0.1590, AVG_ACC: 97.3361
+25-05-30 09:55:12.628 : Epoch: 56/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0392, AVG_ACC: 98.1492 | Validating, AVG_Loss 0.1824, AVG_ACC: 96.7213
+25-05-30 10:17:12.504 : Epoch: 58/100, Learning Rate: 0.00010 | Training, AVG_Loss 0.0357, AVG_ACC: 98.4339 | Validating, AVG_Loss 0.2105, AVG_ACC: 96.3115
+25-05-30 10:40:07.834 : Epoch: 60/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0379, AVG_ACC: 98.6048 | Validating, AVG_Loss 0.1446, AVG_ACC: 96.3115
+25-05-30 11:01:53.138 : Epoch: 62/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0289, AVG_ACC: 98.7756 | Validating, AVG_Loss 0.1810, AVG_ACC: 97.1311
+25-05-30 11:25:58.058 : Epoch: 64/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0252, AVG_ACC: 99.0034 | Validating, AVG_Loss 0.1964, AVG_ACC: 97.7459
+25-05-30 11:50:48.184 : Epoch: 66/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0298, AVG_ACC: 98.5194 | Validating, AVG_Loss 0.2081, AVG_ACC: 97.3361
+25-05-30 12:16:21.975 : Epoch: 68/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0251, AVG_ACC: 98.7756 | Validating, AVG_Loss 0.1985, AVG_ACC: 96.9262
+25-05-30 12:43:15.202 : Epoch: 70/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0257, AVG_ACC: 98.7756 | Validating, AVG_Loss 0.2210, AVG_ACC: 97.9508
+25-05-30 13:10:43.300 : Epoch: 72/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0254, AVG_ACC: 98.8610 | Validating, AVG_Loss 0.2163, AVG_ACC: 97.1311
+25-05-30 13:39:03.577 : Epoch: 74/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0220, AVG_ACC: 99.0604 | Validating, AVG_Loss 0.2499, AVG_ACC: 97.3361
+25-05-30 14:07:13.142 : Epoch: 76/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0236, AVG_ACC: 98.8610 | Validating, AVG_Loss 0.2398, AVG_ACC: 97.7459
+25-05-30 14:36:44.745 : Epoch: 78/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0230, AVG_ACC: 99.0034 | Validating, AVG_Loss 0.2537, AVG_ACC: 97.3361
+25-05-30 15:06:36.832 : Epoch: 80/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0212, AVG_ACC: 98.9465 | Validating, AVG_Loss 0.2634, AVG_ACC: 97.5410
+25-05-30 15:37:12.122 : Epoch: 82/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0308, AVG_ACC: 98.6048 | Validating, AVG_Loss 0.2214, AVG_ACC: 97.1311
+25-05-30 16:08:47.225 : Epoch: 84/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0226, AVG_ACC: 98.9749 | Validating, AVG_Loss 0.2564, AVG_ACC: 97.3361
+25-05-30 16:40:34.062 : Epoch: 86/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0215, AVG_ACC: 99.0034 | Validating, AVG_Loss 0.3047, AVG_ACC: 97.1311
+25-05-30 17:13:42.467 : Epoch: 88/100, Learning Rate: 0.00005 | Training, AVG_Loss 0.0198, AVG_ACC: 99.0319 | Validating, AVG_Loss 0.2662, AVG_ACC: 97.3361
+25-05-30 17:45:24.379 : Epoch: 90/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0168, AVG_ACC: 99.2027 | Validating, AVG_Loss 0.2744, AVG_ACC: 97.7459
+25-05-30 18:17:18.249 : Epoch: 92/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0154, AVG_ACC: 99.3166 | Validating, AVG_Loss 0.2816, AVG_ACC: 97.1311
+25-05-30 18:51:26.170 : Epoch: 94/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0149, AVG_ACC: 99.3451 | Validating, AVG_Loss 0.2854, AVG_ACC: 97.7459
+25-05-30 19:27:46.233 : Epoch: 96/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0171, AVG_ACC: 99.2027 | Validating, AVG_Loss 0.3076, AVG_ACC: 97.5410
+25-05-30 20:08:11.452 : Epoch: 98/100, Learning Rate: 0.00003 | Training, AVG_Loss 0.0151, AVG_ACC: 99.2882 | Validating, AVG_Loss 0.3023, AVG_ACC: 97.3361

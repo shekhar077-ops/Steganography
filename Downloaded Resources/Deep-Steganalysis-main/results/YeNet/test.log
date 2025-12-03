@@ -1,0 +1,46 @@
+25-05-30 21:40:18.256 : ##################################################
+25-05-30 21:40:18.256 : mode: test
+25-05-30 21:40:18.256 : model: YeNet
+25-05-30 21:40:18.256 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-30 21:40:18.257 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-30 21:40:18.257 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-30 21:40:21.934 : ##################################################
+25-05-30 21:40:21.934 : mode: test
+25-05-30 21:40:21.934 : model: YeNet
+25-05-30 21:40:21.935 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-30 21:40:21.941 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-30 21:40:21.941 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-30 21:40:22.064 : ##################################################
+25-05-30 21:40:22.064 : mode: test
+25-05-30 21:40:22.065 : model: YeNet
+25-05-30 21:40:22.065 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-30 21:40:22.065 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-30 21:40:22.065 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 00:10:51.849 : ##################################################
+25-05-31 00:10:51.850 : mode: test
+25-05-31 00:10:51.850 : model: YeNet
+25-05-31 00:10:51.850 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-31 00:10:51.850 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-31 00:10:51.851 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 00:10:55.239 : ##################################################
+25-05-31 00:10:55.240 : mode: test
+25-05-31 00:10:55.240 : model: YeNet
+25-05-31 00:10:55.240 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-31 00:10:55.240 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-31 00:10:55.240 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 00:10:55.269 : ##################################################
+25-05-31 00:10:55.269 : mode: test
+25-05-31 00:10:55.269 : model: YeNet
+25-05-31 00:10:55.270 : train data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/train_data_dir
+25-05-31 00:10:55.270 : val data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/val_data_dir
+25-05-31 00:10:55.270 : test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 00:20:44.929 : ##################################################
+25-05-31 00:20:44.930 : Testing YeNet model
+25-05-31 00:20:44.930 : Test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 04:05:11.704 : ##################################################
+25-05-31 04:05:11.704 : Testing YeNet model
+25-05-31 04:05:11.704 : Test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 04:47:52.332 : ##################################################
+25-05-31 04:47:52.332 : Testing YeNet model
+25-05-31 04:47:52.333 : Test data dir: C:/Users/KIIT/Desktop/Project_bbau/embedding_SVD/Deep-Steganalysis/test_data_dir
+25-05-31 04:47:58.499 : Testing completed. AVG_ACC: 89.2857
